@@ -1,0 +1,8 @@
+Flask
+Flask-Session==0.8.0
+Flask-SQLAlchemy
+psycopg2-binary
+pandas
+openpyxl
+opencc-python-reimplemented
+gunicorn
